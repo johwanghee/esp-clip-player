@@ -1,0 +1,35 @@
+{
+  "version": "2.0.0",
+  "board": "ESP32-C3 SuperMini",
+  "chip": "ESP32-C3",
+  "description": "USB Web Serial 전용 + GPIO 1 PWM 밝기 NVS 저장 (Wi-Fi 제거, 487KB)",
+  "appOnly": [
+    {
+      "name": "firmware.bin",
+      "path": "firmware/firmware.bin",
+      "address": 65536
+    }
+  ],
+  "fullFlash": [
+    {
+      "name": "bootloader.bin",
+      "path": "firmware/bootloader.bin",
+      "address": 0
+    },
+    {
+      "name": "partitions.bin",
+      "path": "firmware/partitions.bin",
+      "address": 32768
+    },
+    {
+      "name": "boot_app0.bin",
+      "path": "firmware/boot_app0.bin",
+      "address": 57344
+    },
+    {
+      "name": "firmware.bin",
+      "path": "firmware/firmware.bin",
+      "address": 65536
+    }
+  ]
+}

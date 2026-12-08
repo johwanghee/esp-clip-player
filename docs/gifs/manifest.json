@@ -1,0 +1,14 @@
+{
+  "gifs": [
+    {
+      "id": "default-clip",
+      "title": "기본 애니메이션 #1",
+      "description": "128×160 ST7735 최적화 샘플 GIF",
+      "file": "gifs/default-clip.gif",
+      "width": 128,
+      "height": 160,
+      "sizeBytes": 832055,
+      "tags": ["기본", "128x160"]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+# PlatformIO build & cache
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# OS & Editor files
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/

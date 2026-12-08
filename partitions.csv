@@ -1,0 +1,8 @@
+# Name,   Type, SubType, Offset,   Size,     Flags
+# 4MB Flash layout without OTA:
+# - nvs:    20 KB  (Wi-Fi / system calibration storage)
+# - app0:   1.375 MB (1,441,792 bytes) factory firmware
+# - spiffs: 2.5625 MB (2,686,976 bytes) LittleFS storage for /animation.gif
+nvs,      data, nvs,     0x9000,   0x5000,
+app0,     app,  factory, 0x10000,  0x160000,
+spiffs,   data, spiffs,  0x170000, 0x290000,
