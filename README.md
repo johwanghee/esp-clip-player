@@ -15,6 +15,21 @@ ESP32-C3 SuperMini와 128×160 ST7735 SPI LCD로 GIF 애니메이션을 무한 �
 
 ---
 
+## 실물 샘플 & 3D 프린팅 케이스
+
+이 펌웨어와 배선을 그대로 적용해 제작한 3D 프린팅 미니 스탠드 실물 구동 샘플입니다.
+
+<p align="center">
+  <a href="https://makerworld.com/models/3778009-esp32-c3-st7735-mini-stand-feat-money-pocket#profileId-4351545">
+    <img src="docs/images/sample-stand.gif" alt="ESP32-C3 ST7735 Mini Stand (feat. Money Pocket) 실물 구동 샘플" width="380">
+  </a>
+</p>
+
+- **모델명**: **ESP32-C3 ST7735 Mini Stand (feat. Money Pocket)**
+- **MakerWorld 링크**: [MakerWorld에서 3D 모델 다운로드 / 상세 보기](https://makerworld.com/models/3778009-esp32-c3-st7735-mini-stand-feat-money-pocket#profileId-4351545)
+
+---
+
 ## 하드웨어 핀맵 (ESP32-C3 SuperMini ↔ ST7735)
 
 ![ESP32-C3 SuperMini ↔ ST7735 128×160 SPI LCD 배선도](docs/images/wiring-diagram.png)
