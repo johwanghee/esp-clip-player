@@ -8,7 +8,350 @@
       "width": 128,
       "height": 160,
       "sizeBytes": 832055,
-      "tags": ["기본", "128x160"]
+      "tags": [
+        "기본",
+        "128x160"
+      ]
+    },
+    {
+      "id": "usd-100",
+      "title": "미국 100달러 (USD $100)",
+      "description": "통화량 1위 미국 달러 최고액권 · 128×160 루프 GIF",
+      "file": "gifs/usd-100.gif",
+      "width": 128,
+      "height": 160,
+      "sizeBytes": 918610,
+      "tags": [
+        "화폐",
+        "USD",
+        "미국",
+        "달러",
+        "100달러",
+        "128x160"
+      ]
+    },
+    {
+      "id": "eur-200",
+      "title": "유로 200유로 (EUR €200)",
+      "description": "통화량 2위 유로 현행 최고액권 · 128×160 루프 GIF",
+      "file": "gifs/eur-200.gif",
+      "width": 128,
+      "height": 160,
+      "sizeBytes": 915131,
+      "tags": [
+        "화폐",
+        "EUR",
+        "유로",
+        "유럽",
+        "200유로",
+        "128x160"
+      ]
+    },
+    {
+      "id": "jpy-10000",
+      "title": "일본 10,000엔 (JPY ¥10,000)",
+      "description": "통화량 3위 일본 엔 최고액권(2024 신권) · 128×160 루프 GIF",
+      "file": "gifs/jpy-10000.gif",
+      "width": 128,
+      "height": 160,
+      "sizeBytes": 930678,
+      "tags": [
+        "화폐",
+        "JPY",
+        "일본",
+        "엔",
+        "10000엔",
+        "128x160"
+      ]
+    },
+    {
+      "id": "gbp-50",
+      "title": "영국 50파운드 (GBP £50)",
+      "description": "통화량 4위 영국 파운드 최고액권 · 128×160 루프 GIF",
+      "file": "gifs/gbp-50.gif",
+      "width": 128,
+      "height": 160,
+      "sizeBytes": 956198,
+      "tags": [
+        "화폐",
+        "GBP",
+        "영국",
+        "파운드",
+        "50파운드",
+        "128x160"
+      ]
+    },
+    {
+      "id": "cny-100",
+      "title": "중국 100위안 (CNY ¥100)",
+      "description": "통화량 5위 중국 위안 최고액권 · 128×160 루프 GIF",
+      "file": "gifs/cny-100.gif",
+      "width": 128,
+      "height": 160,
+      "sizeBytes": 867657,
+      "tags": [
+        "화폐",
+        "CNY",
+        "중국",
+        "위안",
+        "100위안",
+        "128x160"
+      ]
+    },
+    {
+      "id": "chf-1000",
+      "title": "스위스 1,000프랑 (CHF 1,000)",
+      "description": "통화량 6위 스위스 프랑 최고액권 · 128×160 루프 GIF",
+      "file": "gifs/chf-1000.gif",
+      "width": 128,
+      "height": 160,
+      "sizeBytes": 868136,
+      "tags": [
+        "화폐",
+        "CHF",
+        "스위스",
+        "프랑",
+        "1000프랑",
+        "128x160"
+      ]
+    },
+    {
+      "id": "aud-100",
+      "title": "호주 100달러 (AUD A$100)",
+      "description": "통화량 7위 호주 달러 최고액권 · 128×160 루프 GIF",
+      "file": "gifs/aud-100.gif",
+      "width": 128,
+      "height": 160,
+      "sizeBytes": 917526,
+      "tags": [
+        "화폐",
+        "AUD",
+        "호주",
+        "달러",
+        "100호주달러",
+        "128x160"
+      ]
+    },
+    {
+      "id": "cad-100",
+      "title": "캐나다 100달러 (CAD C$100)",
+      "description": "통화량 8위 캐나다 달러 최고액권 · 128×160 루프 GIF",
+      "file": "gifs/cad-100.gif",
+      "width": 128,
+      "height": 160,
+      "sizeBytes": 910454,
+      "tags": [
+        "화폐",
+        "CAD",
+        "캐나다",
+        "달러",
+        "100캐나다달러",
+        "128x160"
+      ]
+    },
+    {
+      "id": "hkd-1000",
+      "title": "홍콩 1,000달러 (HKD HK$1,000)",
+      "description": "통화량 9위 홍콩 달러 최고액권 · 128×160 루프 GIF",
+      "file": "gifs/hkd-1000.gif",
+      "width": 128,
+      "height": 160,
+      "sizeBytes": 876020,
+      "tags": [
+        "화폐",
+        "HKD",
+        "홍콩",
+        "달러",
+        "1000홍콩달러",
+        "128x160"
+      ]
+    },
+    {
+      "id": "sgd-100",
+      "title": "싱가포르 100달러 (SGD S$100)",
+      "description": "통화량 10위 싱가포르 달러 현행 최고액권 · 128×160 루프 GIF",
+      "file": "gifs/sgd-100.gif",
+      "width": 128,
+      "height": 160,
+      "sizeBytes": 863276,
+      "tags": [
+        "화폐",
+        "SGD",
+        "싱가포르",
+        "달러",
+        "100싱가포르달러",
+        "128x160"
+      ]
+    },
+    {
+      "id": "inr-500",
+      "title": "인도 500루피 (INR ₹500)",
+      "description": "통화량 11위 인도 루피 현행 최고액권 · 128×160 루프 GIF",
+      "file": "gifs/inr-500.gif",
+      "width": 128,
+      "height": 160,
+      "sizeBytes": 922351,
+      "tags": [
+        "화폐",
+        "INR",
+        "인도",
+        "루피",
+        "500루피",
+        "128x160"
+      ]
+    },
+    {
+      "id": "sek-1000",
+      "title": "스웨덴 1,000크로나 (SEK 1,000)",
+      "description": "통화량 13위 스웨덴 크로나 최고액권 · 128×160 루프 GIF",
+      "file": "gifs/sek-1000.gif",
+      "width": 128,
+      "height": 160,
+      "sizeBytes": 952632,
+      "tags": [
+        "화폐",
+        "SEK",
+        "스웨덴",
+        "크로나",
+        "1000크로나",
+        "128x160"
+      ]
+    },
+    {
+      "id": "mxn-1000",
+      "title": "멕시코 1,000페소 (MXN $1,000)",
+      "description": "통화량 14위 멕시코 페소 최고액권 · 128×160 루프 GIF",
+      "file": "gifs/mxn-1000.gif",
+      "width": 128,
+      "height": 160,
+      "sizeBytes": 925418,
+      "tags": [
+        "화폐",
+        "MXN",
+        "멕시코",
+        "페소",
+        "1000페소",
+        "128x160"
+      ]
+    },
+    {
+      "id": "nzd-100",
+      "title": "뉴질랜드 100달러 (NZD NZ$100)",
+      "description": "통화량 15위 뉴질랜드 달러 최고액권 · 128×160 루프 GIF",
+      "file": "gifs/nzd-100.gif",
+      "width": 128,
+      "height": 160,
+      "sizeBytes": 860308,
+      "tags": [
+        "화폐",
+        "NZD",
+        "뉴질랜드",
+        "달러",
+        "100뉴질랜드달러",
+        "128x160"
+      ]
+    },
+    {
+      "id": "nok-1000",
+      "title": "노르웨이 1,000크로네 (NOK 1,000)",
+      "description": "통화량 16위 노르웨이 크로네 최고액권 · 128×160 루프 GIF",
+      "file": "gifs/nok-1000.gif",
+      "width": 128,
+      "height": 160,
+      "sizeBytes": 892921,
+      "tags": [
+        "화폐",
+        "NOK",
+        "노르웨이",
+        "크로네",
+        "1000크로네",
+        "128x160"
+      ]
+    },
+    {
+      "id": "twd-2000",
+      "title": "대만 2,000달러 (TWD NT$2,000)",
+      "description": "통화량 17위 대만 달러 최고액권 · 128×160 루프 GIF",
+      "file": "gifs/twd-2000.gif",
+      "width": 128,
+      "height": 160,
+      "sizeBytes": 870588,
+      "tags": [
+        "화폐",
+        "TWD",
+        "대만",
+        "달러",
+        "2000대만달러",
+        "128x160"
+      ]
+    },
+    {
+      "id": "brl-200",
+      "title": "브라질 200헤알 (BRL R$200)",
+      "description": "통화량 18위 브라질 헤알 최고액권 · 128×160 루프 GIF",
+      "file": "gifs/brl-200.gif",
+      "width": 128,
+      "height": 160,
+      "sizeBytes": 918919,
+      "tags": [
+        "화폐",
+        "BRL",
+        "브라질",
+        "헤알",
+        "200헤알",
+        "128x160"
+      ]
+    },
+    {
+      "id": "zar-200",
+      "title": "남아공 200랜드 (ZAR R200)",
+      "description": "통화량 19위 남아공 랜드 최고액권 · 128×160 루프 GIF",
+      "file": "gifs/zar-200.gif",
+      "width": 128,
+      "height": 160,
+      "sizeBytes": 887149,
+      "tags": [
+        "화폐",
+        "ZAR",
+        "남아공",
+        "랜드",
+        "200랜드",
+        "128x160"
+      ]
+    },
+    {
+      "id": "pln-500",
+      "title": "폴란드 500즈워티 (PLN 500 zł)",
+      "description": "통화량 20위 폴란드 즈워티 최고액권 · 128×160 루프 GIF",
+      "file": "gifs/pln-500.gif",
+      "width": 128,
+      "height": 160,
+      "sizeBytes": 930143,
+      "tags": [
+        "화폐",
+        "PLN",
+        "폴란드",
+        "즈워티",
+        "500즈워티",
+        "128x160"
+      ]
+    },
+    {
+      "id": "dkk-500",
+      "title": "덴마크 500크로네 (DKK 500)",
+      "description": "통화량 21위 덴마크 크로네 현행 최고액권 · 128×160 루프 GIF",
+      "file": "gifs/dkk-500.gif",
+      "width": 128,
+      "height": 160,
+      "sizeBytes": 922305,
+      "tags": [
+        "화폐",
+        "DKK",
+        "덴마크",
+        "크로네",
+        "500크로네",
+        "128x160"
+      ]
     }
   ]
 }
