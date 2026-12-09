@@ -39,6 +39,7 @@
       <button class="tab-btn active" data-tab="tab-gif">1. GIF 선택 / 업로드</button>
       <button class="tab-btn" data-tab="tab-device">2. 밝기 &amp; 기기 제어</button>
       <button class="tab-btn" data-tab="tab-flash">3. 웹 펌웨어 업데이트</button>
+      <button class="tab-btn" data-tab="tab-wiring">4. 배선도 &amp; 핀맵</button>
     </nav>
 
     <!-- TAB 1: GIF Gallery & Direct Upload/Converter -->
@@ -310,6 +311,46 @@
           <strong id="flashProgPct">0%</strong>
         </div>
         <div class="bar-bg"><div id="flashProgBar" class="bar-fg"></div></div>
+      </div>
+    </section>
+
+    <!-- TAB 4: Hardware Wiring Diagram & Pinout -->
+    <section id="tab-wiring" class="tab-panel">
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2>하드웨어 배선도 (ESP32-C3 SuperMini ↔ ST7735)</h2>
+            <p class="card-sub">128×160 ST7735 SPI TFT LCD와 ESP32-C3 SuperMini의 8선 연결 및 핀맵 안내입니다.</p>
+          </div>
+          <a class="btn btn-sec btn-sm" href="./images/wiring-diagram.png" target="_blank" rel="noopener">원본 크게 보기</a>
+        </div>
+
+        <a class="wiring-figure" href="./images/wiring-diagram.png" target="_blank" rel="noopener" title="클릭하여 원본 크기로 보기">
+          <img src="./images/wiring-diagram.png" alt="ESP32-C3 SuperMini ↔ ST7735 128×160 SPI LCD 배선도" loading="lazy">
+        </a>
+
+        <div class="pinmap-wrap">
+          <table class="pinmap-table">
+            <thead>
+              <tr>
+                <th>ST7735 핀</th>
+                <th>ESP32-C3 GPIO</th>
+                <th>설명</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><code>GND</code></td><td><code>GND (G)</code></td><td>접지 (공통 GND)</td></tr>
+              <tr><td><code>VCC</code></td><td><code>3.3V</code></td><td>전원 (3.3V 전용 · 5V 연결 주의)</td></tr>
+              <tr><td><code>SCK</code> (SCL)</td><td><code>GPIO 4</code></td><td>SPI 클럭 (기본 27 MHz)</td></tr>
+              <tr><td><code>MOSI</code> (SDA)</td><td><code>GPIO 6</code></td><td>SPI 데이터</td></tr>
+              <tr><td><code>RST</code> (RES)</td><td><code>GPIO 10</code></td><td>LCD 리셋</td></tr>
+              <tr><td><code>DC</code> (A0 / RS)</td><td><code>GPIO 3</code></td><td>Data / Command 선택</td></tr>
+              <tr><td><code>CS</code></td><td><code>GPIO 7</code></td><td>Chip Select</td></tr>
+              <tr><td><code>BLK</code> (LED)</td><td><code>GPIO 1</code></td><td>PWM 백라이트 밝기 제어 (기본 70%, 5 kHz, NVS 저장)</td></tr>
+              <tr><td><code>BOOT</code> 버튼</td><td><code>GPIO 9</code></td><td>보드 내장 버튼 (2초 길게 누르면 USB 업로드 대기 화면 전환)</td></tr>
+            </tbody>
+          </table>
+        </div>
       </div>
     </section>
 

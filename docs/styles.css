@@ -736,3 +736,67 @@ html, body {
   line-height: 1.5;
   margin: 10px 0 0;
 }
+
+/* Wiring Diagram & Pinmap */
+.wiring-figure {
+  display: block;
+  margin: 14px 0 18px;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: #0d121e;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.wiring-figure:hover {
+  border-color: var(--pri);
+}
+
+.wiring-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.pinmap-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+
+.pinmap-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.84rem;
+}
+
+.pinmap-table th,
+.pinmap-table td {
+  padding: 9px 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+}
+
+.pinmap-table thead th {
+  background: #0e1629;
+  color: var(--muted);
+  font-weight: 600;
+  font-size: 0.78rem;
+}
+
+.pinmap-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.pinmap-table tbody tr:hover {
+  background: rgba(56, 189, 248, 0.04);
+}
+
+.pinmap-table code {
+  background: rgba(148, 163, 184, 0.12);
+  padding: 2px 6px;
+  border-radius: 5px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.8rem;
+  color: #e2e8f0;
+}
