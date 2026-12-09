@@ -17,6 +17,8 @@ ESP32-C3 SuperMini와 128×160 ST7735 SPI LCD로 GIF 애니메이션을 무한 �
 
 ## 하드웨어 핀맵 (ESP32-C3 SuperMini ↔ ST7735)
 
+![ESP32-C3 SuperMini ↔ ST7735 128×160 SPI LCD 배선도](docs/images/wiring-diagram.png)
+
 | ST7735 핀 | ESP32-C3 GPIO | 비고 |
 |---|---|---|
 | `SCK` (SCL) | GPIO 4 | SPI 클럭 (기본 27MHz) |
