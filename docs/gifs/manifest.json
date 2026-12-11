@@ -14,6 +14,22 @@
       ]
     },
     {
+      "id": "earth-orbit",
+      "title": "우주에서 본 지구 궤도 (시네마그래프)",
+      "description": "회전 태풍·대기권 빛·반짝이는 별·유성·위성이 흐르는 9.6초 완벽 무한 루프 GIF",
+      "file": "gifs/earth-orbit.gif",
+      "width": 128,
+      "height": 160,
+      "sizeBytes": 228448,
+      "tags": [
+        "우주",
+        "지구",
+        "시네마그래프",
+        "무한루프",
+        "128x160"
+      ]
+    },
+    {
       "id": "usd-100",
       "title": "미국 100달러 (USD $100)",
       "description": "통화량 1위 미국 달러 최고액권 · 128×160 루프 GIF",
