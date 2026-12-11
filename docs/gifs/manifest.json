@@ -15,16 +15,16 @@
     },
     {
       "id": "earth-orbit",
-      "title": "우주에서 본 지구 궤도 (시네마그래프)",
-      "description": "회전 태풍·대기권 빛·반짝이는 별·유성·위성이 흐르는 9.6초 완벽 무한 루프 GIF",
+      "title": "우주선에서 본 지구 궤도 비행",
+      "description": "3D 구면 원근으로 지구·회전 태풍·밤하늘이 끊김 없이 흐르는 9.6초 완벽 무한 루프 GIF",
       "file": "gifs/earth-orbit.gif",
       "width": 128,
       "height": 160,
-      "sizeBytes": 228448,
+      "sizeBytes": 1001289,
       "tags": [
         "우주",
         "지구",
-        "시네마그래프",
+        "궤도",
         "무한루프",
         "128x160"
       ]
