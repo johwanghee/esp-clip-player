@@ -503,11 +503,12 @@ def draw_shooting_star(
 def render_orbital_flyover(
     src_path: Path,
     out_gif: Path,
-    frames_count: int = 120,
-    fps: float = 12.5,
+    frames_count: int = 185,
+    fps: float = 1000.0 / 130.0,
     width: int = 128,
     height: int = 160,
-    colors: int = 112,
+    colors: int = 64,
+    bayer_scale: int = 5,
     supersample: int = 2,
     contact_sheet: Path | None = None,
     panorama_qa: Path | None = None,
@@ -624,15 +625,26 @@ def render_orbital_flyover(
                     sdraw.line((sx, sy - arm, sx, sy + arm), fill=flare, width=1)
                 sdraw.ellipse((sx - sr, sy - sr, sx + sr, sy + sr), fill=col)
 
+            # Two brief, natural-speed (~1.1s) shooting stars across the 24s orbital loop
             draw_shooting_star(
                 sky,
                 t,
-                t_start=0.22,
-                t_end=0.35,
+                t_start=0.16,
+                t_end=0.21,
                 p0=(ren_w * 0.88, ren_h * 0.08),
                 p1=(ren_w * 0.48, ren_h * 0.25),
                 tail_frac=0.30,
                 color=(220, 244, 255),
+            )
+            draw_shooting_star(
+                sky,
+                t,
+                t_start=0.66,
+                t_end=0.71,
+                p0=(ren_w * 0.16, ren_h * 0.09),
+                p1=(ren_w * 0.42, ren_h * 0.23),
+                tail_frac=0.26,
+                color=(255, 244, 224),
             )
 
             sky_bloom = sky.filter(ImageFilter.GaussianBlur(radius=0.9))
@@ -681,7 +693,7 @@ def render_orbital_flyover(
                 "-i",
                 str(palette_path),
                 "-lavfi",
-                "paletteuse=dither=bayer:bayer_scale=3:diff_mode=rectangle",
+                f"paletteuse=dither=bayer:bayer_scale={bayer_scale}:diff_mode=rectangle",
                 "-loop",
                 "0",
                 str(out_gif),
@@ -714,11 +726,17 @@ def main():
     parser = argparse.ArgumentParser(description="Create seamless 3D spacecraft-orbit Earth GIF.")
     parser.add_argument("input", type=Path, help="Source Earth-from-orbit image path")
     parser.add_argument("output", type=Path, help="Output GIF path")
-    parser.add_argument("--frames", type=int, default=120, help="Total frames (default: 120)")
-    parser.add_argument("--fps", type=float, default=12.5, help="Frames per second (default: 12.5 -> 80ms/frame)")
+    parser.add_argument("--frames", type=int, default=185, help="Total frames (default: 185)")
+    parser.add_argument(
+        "--fps",
+        type=float,
+        default=1000.0 / 130.0,
+        help="Frames per second (default: 7.69 -> exact 130ms/frame, 24.05s loop)",
+    )
     parser.add_argument("--width", type=int, default=128, help="Output width (default: 128)")
     parser.add_argument("--height", type=int, default=160, help="Output height (default: 160)")
-    parser.add_argument("--colors", type=int, default=112, help="Max GIF palette colors (default: 112)")
+    parser.add_argument("--colors", type=int, default=64, help="Max GIF palette colors (default: 64)")
+    parser.add_argument("--bayer-scale", type=int, default=5, help="Bayer dither scale 0-5 (default: 5)")
     parser.add_argument("--supersample", type=int, default=2, help="Supersample factor (default: 2)")
     parser.add_argument("--contact-sheet", type=Path, default=None, help="Optional contact sheet PNG")
     parser.add_argument("--panorama-qa", type=Path, default=None, help="Optional unwrapped panorama PNG")
@@ -735,6 +753,7 @@ def main():
         width=args.width,
         height=args.height,
         colors=args.colors,
+        bayer_scale=args.bayer_scale,
         supersample=args.supersample,
         contact_sheet=args.contact_sheet,
         panorama_qa=args.panorama_qa,

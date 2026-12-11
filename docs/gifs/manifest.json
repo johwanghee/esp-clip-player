@@ -16,11 +16,11 @@
     {
       "id": "earth-orbit",
       "title": "우주선에서 본 지구 궤도 비행",
-      "description": "3D 구면 원근으로 지구·회전 태풍·밤하늘이 끊김 없이 흐르는 9.6초 완벽 무한 루프 GIF",
+      "description": "3D 구면 원근으로 지구·회전 태풍·밤하늘이 유유히 흐르는 24초 완벽 무한 루프 GIF",
       "file": "gifs/earth-orbit.gif",
       "width": 128,
       "height": 160,
-      "sizeBytes": 1001289,
+      "sizeBytes": 1243606,
       "tags": [
         "우주",
         "지구",
